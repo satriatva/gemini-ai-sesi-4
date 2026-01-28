@@ -40,3 +40,23 @@ Model default yang dipakai:
 ```bash
 git clone https://github.com/satriatva/gemini-ai-sesi-4.git
 cd gemini-ai-sesi-4
+```
+
+### 2) Install dependencies
+```bash
+npm install
+```
+
+### 3) Konfigurasi Environment
+Buat file .env di root project:
+
+```env
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+PORT=YOUR_PORT
+```
+
+### 4) Menjalankan Server
+```bash
+node index.js
+```
+
